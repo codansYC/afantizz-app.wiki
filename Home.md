@@ -86,7 +86,7 @@
          "rent_mode":"1",\
          "traffic":"距离6号线东靖路300米；距离6号线、12号线巨峰路1300米",\
          "date":"2018-01-19",\
-         "benefit":"",\
+         "is_benefit":1,\
          "room_num":"1",\
          "hall_num":"0",\
          "room_type":"1",\
