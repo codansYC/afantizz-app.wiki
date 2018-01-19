@@ -92,6 +92,7 @@
          "room_type":"1",\
          "kitchen_type":"0",\
          "thumb_images":['http://img.afantizz.com/20180120/jfkdslajfkds.jpg']\
+         "is_toilet_single": 1  
        }\
     ]\
  }
