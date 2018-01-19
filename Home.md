@@ -61,3 +61,41 @@
      "err_msg": "success", 
      "data": {}
   }  
+
+5、 房源列表
+ url: /house/list
+ 参数：district_code: 310101\
+      subway: 1号线\
+      min_price: 1000\
+      max_price: 5000\
+      rent_mode: 1  （出租方式：1-合租；2-整租；3-公寓）\
+      sort_type: 1   (排序方式：0-默认发布时间；1-价格；2-面积；3-最快可入住时间)\
+      page：1 (页码,每页10条)\
+  以上参数均可不传\
+ 返回数据：{
+     "err_code":0,
+     "err_msg":"success",
+     "data":[
+        {
+         "house_id":"123",
+         "title":"转租东靖路近地铁站公寓",
+         "price":"1900",
+         "district":"浦东新区",
+         "address":"东陆路86号",
+         "rent_mode":"1",
+         "traffic":"距离6号线东靖路300米；距离6号线、12号线巨峰路1300米",
+         "date":"2018-01-19",
+         "benefit":"",
+         "room_num":"1",
+         "hall_num":"0",
+         "room_type":"1",
+         "kitchen_type":"0",
+         "thumb_images":['http://img.afantizz.com/20180120/jfkdslajfkds.jpg']
+       }
+    }
+ }
+
+6、 房源搜索
+ url: /house/search
+ 参数：keyword: ""  搜索关键字
+ 返回数据同房源列表
